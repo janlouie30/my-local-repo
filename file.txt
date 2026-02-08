@@ -1,7 +1,4 @@
 Initial content
-<<<<<<< HEAD
 Login new feature
 Something added
 Somehow I added this
-=======
->>>>>>> parent of 20fa510 (Added login feature)
